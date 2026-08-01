@@ -2,7 +2,7 @@ import React from 'react';
 import { teamMembers } from '../data/teamData';
 import StudentCard from '../components/StudentCard';
 
-const Equipe = () => {
+const Equipes = () => {
   return (
     <main className="page-container">
       <h1 className="center-text">Notre Équipe</h1>
@@ -15,4 +15,4 @@ const Equipe = () => {
   );
 };
 
-export default Equipe;
+export default Equipes;

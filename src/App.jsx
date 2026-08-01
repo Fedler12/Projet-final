@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Home from './pages/Home';
-import Equipe from './pages/Equipes';
+import Equipes from './pages/Equipes';
 import Contact from './pages/Contact';
 
 function App() {
