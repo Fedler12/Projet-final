@@ -8,9 +8,9 @@ const Header = ({ theme, toggleTheme }) => {
         <h2 className="logo">LOG3500</h2>
         <nav>
           <ul className="nav-links">
-            <li><Link to="/">Accueil</Link></li>
-            <li><Link to="/equipe">Équipe</Link></li>
-            <li><Link to="/contact">Contact</Link></li>
+            <li><Link to="/">Home</Link></li>
+            <li><Link to="/Equipes">Équipe</Link></li>
+            <li><Link to="/Contact">Contact</Link></li>
           </ul>
         </nav>
         <button onClick={toggleTheme} className="theme-btn">
