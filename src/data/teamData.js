@@ -23,7 +23,7 @@ export const teamMembers = [
     id: 3,
     nom: "Celys",
     prenom: "Gerald",
-    photo: "/images/Celys.jpeg",
+    photo: "/images/celys.jpeg",
     githubUsername: "geraldcelys3-bot",
     
     competences: ["HTML5 Sémantique", "Accessibilité Web (ARIA)", "CSS pure", "Tests W3C"],
@@ -33,7 +33,7 @@ export const teamMembers = [
     id: 4,
     nom: "Pierre",
     prenom: "Ann-yola",
-    photo: "/images/Annyola.jpeg",
+    photo: "/images/annyola.jpeg",
     githubUsername: "isteahaypierre-a11y",
     
     competences: ["Context API", "JavaScript ES6+", "Vite", "GitHub API"],
