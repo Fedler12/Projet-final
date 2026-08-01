@@ -3,7 +3,7 @@ export const teamMembers = [
     id: 1,
     nom: "Pierre",
     prenom: "Fedler",
-    photo: "/images/fede.jpg",
+    photo: "/images/fedler.jpeg",
     githubUsername: "fedler12",
 
     competences: ["React.js", "Node.js", "CSS Grid / Flexbox", "Git"],
@@ -13,7 +13,7 @@ export const teamMembers = [
     id: 2,
     nom: "Pierre",
     prenom: "Wedner",
-    photo: "/images/wedner.jpg",
+    photo: "/images/wedner.jpeg",
     githubUsername: "wednerpi-pixel",
     
     competences: ["Express.js", "REST APIs", "JSON Database", "DevOps"],
@@ -23,7 +23,7 @@ export const teamMembers = [
     id: 3,
     nom: "Celys",
     prenom: "Gerald",
-    photo: "/images/gerald.jpg",
+    photo: "/images/Celys.jpeg",
     githubUsername: "geraldcelys3-bot",
     
     competences: ["HTML5 Sémantique", "Accessibilité Web (ARIA)", "CSS pure", "Tests W3C"],
@@ -33,7 +33,7 @@ export const teamMembers = [
     id: 4,
     nom: "Pierre",
     prenom: "Ann-yola",
-    photo: "/images/Ann-yola.jpg",
+    photo: "/images/Annyola.jpeg",
     githubUsername: "isteahaypierre-a11y",
     
     competences: ["Context API", "JavaScript ES6+", "Vite", "GitHub API"],
