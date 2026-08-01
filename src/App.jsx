@@ -21,7 +21,7 @@ function App() {
       <Header theme={theme} toggleTheme={toggleTheme} />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/equipe" element={<Equipe />} />
+        <Route path="/equipes" element={<Equipes />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
     </Router>

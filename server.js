@@ -1,6 +1,10 @@
-const express = require('express');
-const path = require('path');
-const fs = require('fs');
+import express from 'express';
+import path from 'path';
+import fs from 'fs';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -29,7 +33,11 @@ app.post('/api/contact', (req, res) => {
   fs.readFile(filePath, 'utf8', (err, data) => {
     let messages = [];
     if (!err && data) {
-      try { messages = JSON.parse(data); } catch (e) { messages = []; }
+      try {
+        messages = JSON.parse(data);
+      } catch (e) {
+        messages = [];
+      }
     }
     messages.push(newMessage);
 
@@ -41,7 +49,8 @@ app.post('/api/contact', (req, res) => {
 });
 
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'dist', 'index.html'));
+  const indexPath = path.join(__dirname, 'dist', 'index.html');
+  res.sendFile(indexPath);
 });
 
 app.listen(PORT, () => console.log(`Serveur prêt sur le port ${PORT}`));
